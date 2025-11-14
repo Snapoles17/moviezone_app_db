@@ -1,0 +1,10 @@
+# Configuración del analizador estático de Dart para detectar errores, advertencias y aplicar reglas de estilo.
+
+# Activar conjunto de reglas recomendadas para apps Flutter
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+  # Puedes activar o desactivar reglas específicas aquí
+  # avoid_print: false
+  # prefer_single_quotes: true

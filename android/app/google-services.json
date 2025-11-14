@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "562454830262",
+    "project_id": "moviezone-app-db",
+    "storage_bucket": "moviezone-app-db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562454830262:android:421436f0dc0a4f0a9f9a17",
+        "android_client_info": {
+          "package_name": "com.udg.moviezone_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaiNp7KLDB8eYaucjGLbCmHYIv06BnXL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
